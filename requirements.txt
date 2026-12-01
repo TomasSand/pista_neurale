@@ -1,0 +1,9 @@
+muselsl
+pylsl
+numpy
+pandas
+mne
+neurokit2
+pyserial
+python-osc
+musicalbeeps

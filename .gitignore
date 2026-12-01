@@ -1,0 +1,6 @@
+*.npy
+env/
+output/
+.idea/
+__pycache__/
+.DS_Store
