@@ -58,3 +58,7 @@ python main.py
 
 - This is a research prototype, not a medical device.
 - The threshold is fixed in `main.py`. A calibration routine is available in `acquisition.py` but is commented out.
+
+## Author
+
+Tommaso Colafiglio
